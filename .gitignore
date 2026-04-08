@@ -10,3 +10,4 @@ dist_touch/
 *.spec.bak
 *.exe
 test_btn.png
+demo_images/
