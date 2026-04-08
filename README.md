@@ -112,9 +112,13 @@ All folder names are customizable in Settings.
 
 ## Duplicate Finder
 
+<p align="center">
+  <img src="screenshots/03_duplicates.png" alt="Duplicate Finder — side-by-side comparison with similarity percentage" width="800">
+</p>
+
 1. Go to **View > Duplicate Finder**
 2. Select a folder and click **Start Search**
-3. Images are compared using perceptual hashing
+3. Images are compared using perceptual hashing — similarity percentage shown between pairs
 4. For each pair: **1** = keep left, **2** = keep right, **0** = delete both, **3** = skip
 
 ## Requirements
