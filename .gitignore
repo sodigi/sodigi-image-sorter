@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+build/
+build_touch/
+dist/
+dist_touch/
+*.egg-info/
+.eggs/
+*.spec.bak
+*.exe
+test_btn.png
